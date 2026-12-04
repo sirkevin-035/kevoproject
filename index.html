@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRESHLINK AGRO SOLUTIONS | Smart Farming Advisory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Freshlink<span>&nbsp;Agro&nbsp; Solutions</span></h2>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            ☰
+        </button>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Better Farming Starts With Better Information!</h1>
+
+        <p>
+            Get reliable agricultural information directly to your
+            mobile phone through SMS. No smartphone or internet
+            connection required!
+        </p>
+
+        <a href="#pricing" class="btn">Get Started</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <h2>Empowering Small-Scale Farmers</h2>
+
+    <p>
+        FreshLink helps farmers in rural Kenya make better farming
+        decisions through affordable and timely SMS agricultural
+        advisory services.
+    </p>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <p>Everything you need to make smarter farming decisions.</p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Weather Updates</h3>
+            <p>Receive weather forecasts to plan your farming activities.</p>
+            <a href="#contact" class="small-btn">Learn More</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Planting Advice</h3>
+            <p>Discover the best planting seasons and farming practices.</p>
+            <a href="#contact" class="small-btn">Learn More</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Pest & Disease Control</h3>
+            <p>Learn how to identify and manage crop pests and diseases.</p>
+            <a href="#contact" class="small-btn">Learn More</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Market Prices</h3>
+            <p>Access market price information to make better selling decisions.</p>
+            <a href="#contact" class="small-btn">Learn More</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- BENEFITS SECTION -->
+<section class="benefits">
+    <h2>Why Choose FreshLink?</h2>
+
+    <div class="benefit-container">
+        <div>✓ Affordable monthly subscription</div>
+        <div>✓ No internet required</div>
+        <div>✓ Works with basic mobile phones</div>
+        <div>✓ Timely agricultural information</div>
+    </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing" id="pricing">
+    <h2>Simple & Affordable Pricing</h2>
+
+    <div class="price-card">
+        <h3>Farmer Monthly Plan</h3>
+        <h1>KSh 100 <span>/ Month</span></h1>
+
+        <p>Get access to useful agricultural information through SMS.</p>
+
+        <ul>
+            <li>Weather updates</li>
+            <li>Planting recommendations</li>
+            <li>Pest and disease advice</li>
+            <li>Market price information</li>
+        </ul>
+
+        <button class="btn" onclick="subscribeNow()">
+            Subscribe Now
+        </button>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2>Get In Touch</h2>
+
+    <p>Have questions? Send us a message on WhatsApp.</p>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+               placeholder="Your Name" required>
+
+        <input type="tel" id="phone"
+               placeholder="Your Phone Number" required>
+
+        <textarea id="message"
+                  placeholder="Write your message here..."
+                  required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+
+  <button class="btn whatsapp-btn" onclick="contactWhatsApp()">
+    Contact Us on WhatsApp
+</button>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>Freshlink<span>&nbsp;Agro&nbsp; Solutions</span></h2>
+
+    <p>Supporting Small-Scale Farmers Across Kenya.</p>
+
+    <p>&copy; 2026 FreshLink Agro Solutions. All Rights Reserved.</p>
+
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+<!-- The Button -->
+
+
+<!-- The Button -->
+
+
+<!-- The JavaScript -->
+<script>
+    function contactWhatsApp() {
+        // 1. Phone number (IMPORTANT: No +, no spaces, no dashes)
+        var phoneNumber = "254718267788"; 
+        
+        // 2. The message (Using backticks ` ` allows for multi-line text safely)
+        var message = `Are you a small-scale farmer struggling to access reliable farming information? Do you sometimes lose crops because of pests, diseases, unpredictable weather or a lack of timely farming advice?
+
+We have a solution for you!
+
+Introducing our SMS Farming Advisory Service, designed specifically for small-scale farmers in rural Kenya. Through simple text messages sent directly to your mobile phone, you can receive timely weather updates, planting advice, pest and disease management tips, and market price information.
+
+The best part? You don't need a smartphone or internet connection! Our service is affordable, costing only KSh 100 per month, helping you save time, make better farming decisions, reduce crop losses and improve your farm income.`; 
+        
+        // 3. Encode the message so it works in a URL (handles spaces and line breaks)
+        var encodedMessage = encodeURIComponent(message);
+        
+        // 4. Construct the WhatsApp URL
+        var whatsappUrl = "https://wa.me/" + phoneNumber + "?text=" + encodedMessage;
+        
+        // 5. Open the link
+        window.open(whatsappUrl, "_blank");
+    }
+</script>
+</html>
